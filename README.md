@@ -1,14 +1,20 @@
 🥽 PICO Spatial AI Study & Focus Hub
 
-An immersive 3D Spatial Computing Study & Productivity Workspace built for PICO OS (PICO 4 / PICO 4 Ultra) using Jetpack Compose for Spatial UI and powered by Google Gemini AI.
+An immersive 3D Spatial Computing Study & Productivity Workspace built for PICO OS (PICO 4 / PICO 4 Ultra) using Jetpack Compose for Spatial UI and Google Gemini AI.
+
+🔗 Quick Links for Judges & Reviewers
+
+• 💻 Full Source Code: View HomePage.kt on GitHub
+• 📦 Download Pre-Built APK: Latest GitHub Actions Build (app-debug.apk)
+• 🎥 Live Demo Video: (Upload your screen recording to YouTube/Google Drive and paste the link here)
 
 ✨ Key Features
 
-• 🧠 Spatial Gemini AI Study Tutor: Side-by-side interactive AI tutor capable of explaining complex concepts (Quantum Physics, Spatial UI, Machine Learning, or any custom topic) in clear, student-friendly bullet points.
-• 📝 Instant AI Quiz Generator: Generate quick 3-question multiple-choice quizzes on any study topic directly inside your XR workspace.
-• ⏱️ Built-in Focus Timer (Pomodoro): Integrated 25-minute countdown timer with Start, Pause, and Reset controls to maintain deep focus in VR/MR.
+• 🧠 Spatial Gemini AI Study Tutor: Side-by-side interactive AI tutor that explains complex concepts (Quantum Physics, Spatial UI, Machine Learning, or any custom topic) in concise bullet points.
+• 📝 Instant AI Quiz Generator: Generates 3-question multiple-choice quizzes on any study topic directly inside the XR workspace.
+• ⏱️ Built-in Focus Timer (Pomodoro): Integrated 25-minute countdown timer with Start, Pause, and Reset controls for deep VR/MR study sessions.
 • 🗒️ Quick Spatial Notes: Capture and review study notes alongside your AI tutor without leaving your virtual environment.
-• ⚡ Automated CI/CD APK Builds: Configured with GitHub Actions to automatically compile and package debug APKs on every push.
+• ⚡ Automated CI/CD APK Builds: Configured with GitHub Actions to compile and package debug APKs automatically.
 
 🛠️ Tech Stack
 
@@ -17,14 +23,14 @@ An immersive 3D Spatial Computing Study & Productivity Workspace built for PICO 
 • AI Engine: Google Gemini API (generateContent REST integration)
 • CI/CD: GitHub Actions (./gradlew assembleDebug)
 
-🚀 Getting Started
+🚀 How to Run & Test
 
-1. Download the APK: Go to the Actions tab in this repository, open the latest successful workflow run, and download the app-debug.apk artifact.
-2. Install on PICO Headset: Transfer the APK to your PICO 4 / PICO 4 Ultra headset and install it via the File Manager.
-3. Activate Live AI: Launch the app and paste your Google Gemini API Key (AIza...) in the top-right input box (works in offline Demo Mode without a key).
+1. Open the GitHub Actions Builds page and click the latest green checkmark (✓) workflow.
+2. Scroll down to Artifacts and download pico-app-apk, then extract app-debug.apk.
+3. Install the APK on a PICO 4 / PICO 4 Ultra headset (or PICO Spatial Emulator in Android Studio).
+4. Launch the app and paste your Google Gemini API Key (AIza...) in the top-right box (or test immediately in offline Demo Mode).
 
 👨‍💻 Author
 
-Abdul Samad Shaikh
-AI Agent & Spatial Computing Builder
-GitHub Profile# pico-space-app
+Abdul Samad Shaikh — AI Agent & Spatial Computing Builder
+🔗 GitHub Profile
