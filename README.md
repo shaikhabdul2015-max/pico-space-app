@@ -3,6 +3,12 @@
 An immersive 3D Spatial Computing Study & Productivity Workspace built for PICO OS (PICO 4 / PICO 4 Ultra) using Jetpack Compose for Spatial UI and Google Gemini AI.
 
 🔗 Quick Links for Judges & Reviewers
+## 🔗 Quick Links for Judges & Reviewers
+
+- **Full Source Code:** https://github.com
+- **Download Pre-Built APK:** https://github.com
+- **Live Demo Video:** (यहाँ अपना YouTube या Google Drive वीडियो लिंक पेस्ट करें)
+
 
 • 💻 Full Source Code: View HomePage.kt on GitHub
 • 📦 Download Pre-Built APK: Latest GitHub Actions Build (app-debug.apk)
