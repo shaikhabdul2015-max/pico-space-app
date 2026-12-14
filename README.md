@@ -35,6 +35,11 @@ An immersive 3D Spatial Computing Study & Productivity Workspace built for PICO 
 2. Scroll down to Artifacts and download pico-app-apk, then extract app-debug.apk.
 3. Install the APK on a PICO 4 / PICO 4 Ultra headset (or PICO Spatial Emulator in Android Studio).
 4. Launch the app and paste your Google Gemini API Key (AIza...) in the top-right box (or test immediately in offline Demo Mode).
+5. ## 🔗 Quick Links for Judges
+
+- **Download Pre-Built APK:** https://github.com
+- **Live Demo Video:** (यहाँ अपना YouTube या Google Drive वीडियो लिंक पेस्ट करें)
+
 
 👨‍💻 Author
 
